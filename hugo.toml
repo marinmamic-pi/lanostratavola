@@ -1,0 +1,7 @@
+baseURL = "https://lanostratavola.com/"
+languageCode = "en"
+title = "New Publication"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+
+[params]
+  placeholder = true
