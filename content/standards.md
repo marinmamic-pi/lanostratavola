@@ -75,3 +75,9 @@ When we get something wrong we correct it in public:
 There is no public contact route yet. This is a gap, not a policy: the publication launched
 without a working inbound channel, and we would rather say so than publish an address nobody
 reads. The route will be published on this page, with a date, when it exists.
+
+*Checked 14 December 2026:* the domain has inbound mail routing configured at the DNS level
+(Cloudflare's mail service), but no mailbox on it has been confirmed to reach a person, and we
+have not published an address we cannot vouch for. Until a route exists, a reader who spots an
+error has no way to tell us. That is the honest cost of launching today, and it is written here
+rather than dressed up.
