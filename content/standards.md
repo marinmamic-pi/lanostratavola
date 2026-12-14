@@ -43,6 +43,21 @@ Drafting tools, including local language models, may be used for structure and f
 Every published sentence is read, checked and approved by a named editor, who is responsible
 for it. No piece is published unreviewed.
 
+## Who approves a page {#who-approves}
+
+A page goes live when two people have approved it, and their names are in the commit that publishes
+it:
+
+- the **editor** approves the words — every sentence, its source and its date;
+- the **designer** approves the page — layout, images, credits and licences.
+
+Either of the two can stop a page; neither can overrule the other. If they disagree, the page stays
+down until they agree, and the disagreement is written in the record. The chief executive is told
+when a page goes live, not asked before it. A correction is approved the same way, by the same two,
+and the other is told the same day.
+
+This is how the site has been made since its first day. It is written down here on its third.
+
 ## Independence
 
 There is no advertising, no sponsored content, no paid placement and no affiliate linking on
@@ -73,6 +88,11 @@ When we get something wrong we correct it in public:
 ## Contact
 
 Write to **letters@lanostratavola.com** for corrections, questions, and tips.
+
+The newsletter sign-up lives in the shared mailing system, on a form shared with *Olive & Vine*
+and *Mare e Terra*: [subscribe.mare-e-terra.com/subscription/form](https://subscribe.mare-e-terra.com/subscription/form).
+It lists three newsletters and the boxes come ticked. It has not been tested end to end; the home
+page says what we know and what we do not.
 
 The address is configured on our domain: a routing rule forwarding it to a mailbox a person
 reads was set up on 13 December 2026. We have not yet confirmed delivery with a message from
