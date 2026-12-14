@@ -193,6 +193,33 @@ a:focus-visible { outline: 2px solid var(--sea); outline-offset: 3px; }
 .prose hr { border: 0; border-top: 1px solid var(--rule); margin: 2.4rem 0; }
 .prose em { font-style: italic; }
 
+/* ---------------------------------------------------------------- figure
+   Added day 02 with the picture plan (workspace/designer/picture-plan-day-02.md).
+   A figure is documentary or credited illustration; the credit line is not optional. */
+.figure { margin: 1.6rem 0 1.8rem; }
+.figure--lead { margin-top: 0; }
+.figure__img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  background: var(--paper-deep);
+}
+.figure__caption {
+  margin-top: .55rem;
+  padding-top: .45rem;
+  border-top: 1px solid var(--rule);
+  font-family: var(--sans);
+  font-size: .82rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  max-width: var(--measure);
+}
+.figure__text { display: block; color: var(--ink); margin-bottom: .2rem; }
+.figure__credit { display: block; }
+.figure__licence { font-variant-caps: all-small-caps; letter-spacing: .02em; }
+
 /* ---------------------------------------------------------------- footer */
 .footer { border-top: 1px solid var(--rule); padding: 1.6rem 0 2.6rem; margin-top: 1rem; }
 .footer__line { margin: 0 0 .4rem; font-family: var(--sans); font-size: .82rem; color: var(--ink-soft); max-width: 52ch; }

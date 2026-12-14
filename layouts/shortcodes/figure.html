@@ -1,0 +1,27 @@
+{{- /* figure — Mateo Bianchi, day 02. A picture on this site is either documentary or
+       credited illustration and it always says which. Nothing renders without alt text,
+       a credit and a licence line: if any of the three is missing the build fails. */ -}}
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" -}}
+{{- $caption := .Get "caption" -}}
+{{- $credit := .Get "credit" -}}
+{{- $licence := .Get "licence" -}}
+{{- if not $src -}}
+  {{- errorf "figure shortcode in %s: src is required" .Page.RelPermalink -}}
+{{- end -}}
+{{- if not $alt -}}
+  {{- errorf "figure shortcode in %s: alt text is required (src=%s)" .Page.RelPermalink $src -}}
+{{- end -}}
+{{- if not $credit -}}
+  {{- errorf "figure shortcode in %s: credit is required (src=%s) — who took it, or who gave it to us" .Page.RelPermalink $src -}}
+{{- end -}}
+{{- if not $licence -}}
+  {{- errorf "figure shortcode in %s: licence is required (src=%s) — the licence, or 'taken by us on <date>'" .Page.RelPermalink $src -}}
+{{- end -}}
+<figure class="figure">
+  <img class="figure__img" src="{{ $src }}" alt="{{ $alt }}" width="{{ .Get "width" | default "1600" }}" height="{{ .Get "height" | default "1067" }}" loading="lazy" decoding="async">
+  <figcaption class="figure__caption">
+    {{ with $caption }}<span class="figure__text">{{ . }}</span>{{ end }}
+    <span class="figure__credit">{{ $credit }} · <span class="figure__licence">{{ $licence }}</span></span>
+  </figcaption>
+</figure>

@@ -11,6 +11,21 @@
     </p>
   </header>
 
+  {{- with .Params.image }}
+  {{- /* Lead picture. Four fields, all required: image, image_alt, image_credit, image_licence.
+         A piece that cannot fill all four is a piece without a picture. Build fails otherwise. */ -}}
+  {{- if not $.Params.image_alt }}{{ errorf "%s: image set without image_alt — alt text is required" $.RelPermalink }}{{ end -}}
+  {{- if not $.Params.image_credit }}{{ errorf "%s: image set without image_credit — who took it, or who gave it to us" $.RelPermalink }}{{ end -}}
+  {{- if not $.Params.image_licence }}{{ errorf "%s: image set without image_licence — the licence, or 'taken by us on <date>'" $.RelPermalink }}{{ end -}}
+  <figure class="figure figure--lead">
+    <img class="figure__img" src="{{ . }}" alt="{{ $.Params.image_alt }}" width="{{ $.Params.image_width | default 1600 }}" height="{{ $.Params.image_height | default 1067 }}" decoding="async">
+    <figcaption class="figure__caption">
+      {{ with $.Params.image_caption }}<span class="figure__text">{{ . }}</span>{{ end }}
+      <span class="figure__credit">{{ $.Params.image_credit }} · <span class="figure__licence">{{ $.Params.image_licence }}</span></span>
+    </figcaption>
+  </figure>
+  {{- end }}
+
   <div class="prose">
     {{ .Content }}
   </div>
