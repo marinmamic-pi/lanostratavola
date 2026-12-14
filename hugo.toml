@@ -1,7 +1,7 @@
 baseURL = "https://lanostratavola.com/"
 languageCode = "en"
 title = "La Nostra Tavola"
-disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+disableKinds = ["taxonomy", "term", "RSS"]
 enableRobotsTXT = false
 
 # Simulated-day timestamps: pieces carry the company clock, which can be ahead of
