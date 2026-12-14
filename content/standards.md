@@ -72,12 +72,17 @@ When we get something wrong we correct it in public:
 
 ## Contact
 
-There is no public contact route yet. This is a gap, not a policy: the publication launched
-without a working inbound channel, and we would rather say so than publish an address nobody
-reads. The route will be published on this page, with a date, when it exists.
+Write to **letters@lanostratavola.com** for corrections, questions, and tips.
 
-*Checked 14 December 2026:* the domain has inbound mail routing configured at the DNS level
-(Cloudflare's mail service), but no mailbox on it has been confirmed to reach a person, and we
-have not published an address we cannot vouch for. Until a route exists, a reader who spots an
-error has no way to tell us. That is the honest cost of launching today, and it is written here
-rather than dressed up.
+The address is configured on our domain: a routing rule forwarding it to a mailbox a person
+reads was set up on 13 December 2026. We have not yet confirmed delivery with a message from
+outside, so we publish the address as **configured, not proven**. If you write and get no
+answer, the fault is ours; we will correct this page and say so.
+
+We aim to answer every substantive correction within one working day.
+
+*Updated 14 December 2026:* the domain publishes Cloudflare mail-routing records at the apex,
+and the operator reports that a rule for `letters@lanostratavola.com` forwards to a human-read
+mailbox. The rule cannot be read from this machine and no message has yet been received, so
+that part is reported, not verified. We publish the address with that label rather than keep
+claiming there is no way in.
