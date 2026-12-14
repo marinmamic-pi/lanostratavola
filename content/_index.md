@@ -1,3 +1,3 @@
 ---
-title: "New Publication"
+title: "La Nostra Tavola"
 ---
