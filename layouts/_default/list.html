@@ -1,0 +1,16 @@
+{{ define "main" }}
+<section class="archive">
+  <h1 class="section-head">{{ .Title }}</h1>
+  {{ .Content }}
+  <ol class="archive__list">
+    {{ range .Pages }}
+    <li class="archive__item">
+      <p class="kicker">{{ with .Params.format }}{{ . }}{{ else }}Piece{{ end }}</p>
+      <h2 class="archive__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      {{ with .Params.dek }}<p class="archive__dek">{{ . }}</p>{{ end }}
+      <p class="byline">{{ with .Params.author }}{{ . }}{{ else }}The editors{{ end }} · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>
+    </li>
+    {{ end }}
+  </ol>
+</section>
+{{ end }}

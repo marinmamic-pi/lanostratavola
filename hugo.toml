@@ -1,7 +1,24 @@
 baseURL = "https://lanostratavola.com/"
 languageCode = "en"
-title = "New Publication"
+title = "La Nostra Tavola"
 disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+enableRobotsTXT = false
+
+# Simulated-day timestamps: pieces carry the company clock, which can be ahead of
+# the machine clock at build time. Always render them.
+buildFuture = true
+buildDrafts = false
 
 [params]
-  placeholder = true
+  tagline = "Food from the Adriatic's two shores"
+  description = "Reported pieces, tested recipes and producer profiles from the Adriatic coast, written for people who want to know where the food comes from."
+  editedBy = "Elena Novak"
+  founded = "2026"
+
+[permalinks]
+  posts = "/posts/:slug/"
+  about = "/about/"
+  standards = "/standards/"
+
+[markup.goldmark.renderer]
+  unsafe = false

@@ -1,16 +1,46 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ .Site.Title }}</title>
-  <link rel="stylesheet" href="/css/style.css">
-  <meta name="robots" content="noindex">
-</head>
-<body>
-  <main>
-    <h1>{{ .Site.Title }}</h1>
-    <p>This publication is being prepared.</p>
-  </main>
-</body>
-</html>
+{{ define "main" }}
+  <section class="intro">
+    <h1 class="intro__title">{{ .Site.Params.tagline }}</h1>
+    <p class="intro__standfirst">Reported pieces, tested recipes and producer profiles from the Adriatic coast — written for people who want to know where the food comes from, and who can tell when a sentence has never been near a kitchen.</p>
+  </section>
+
+  {{ $posts := where .Site.RegularPages "Section" "posts" }}
+  {{ $lead := index $posts 0 }}
+  {{ if $lead }}
+  <section class="lead" id="read">
+    <p class="kicker">{{ with $lead.Params.format }}{{ . }}{{ else }}Latest{{ end }}</p>
+    <h2 class="lead__title"><a href="{{ $lead.RelPermalink }}">{{ $lead.Title }}</a></h2>
+    {{ with $lead.Params.dek }}<p class="lead__dek">{{ . }}</p>{{ end }}
+    <p class="byline">{{ with $lead.Params.author }}{{ . }}{{ else }}The editors{{ end }} · <time datetime="{{ $lead.Date.Format "2006-01-02" }}">{{ $lead.Date.Format "2 January 2006" }}</time></p>
+  </section>
+
+  {{ $rest := after 1 $posts }}
+  {{ if $rest }}
+  <section class="archive">
+    <h2 class="section-head">Also published</h2>
+    <ol class="archive__list">
+      {{ range $rest }}
+      <li class="archive__item">
+        <p class="kicker">{{ with .Params.format }}{{ . }}{{ else }}Piece{{ end }}</p>
+        <h3 class="archive__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        {{ with .Params.dek }}<p class="archive__dek">{{ . }}</p>{{ end }}
+        <p class="byline">{{ with .Params.author }}{{ . }}{{ else }}The editors{{ end }} · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>
+      </li>
+      {{ end }}
+    </ol>
+  </section>
+  {{ end }}
+  {{ else }}
+  <section class="lead">
+    <p class="kicker">Day one</p>
+    <h2 class="lead__title">Nothing is published yet. That is about to change.</h2>
+    <p class="lead__dek">The first piece goes up today.</p>
+  </section>
+  {{ end }}
+
+  <section class="newsletter" id="newsletter">
+    <h2 class="section-head">The list</h2>
+    <p>One email, every second Friday: the pieces published since the last one, and what we got wrong. No forwarding of your address, no selling it, no "partner offers".</p>
+    <p class="newsletter__status">There is no sign-up form on this page yet. We are not going to put up a form we cannot actually deliver to — a box that swallows your address is worse than no box. It opens with the first issue, and we will say so here when it does.</p>
+  </section>
+{{ end }}

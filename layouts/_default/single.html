@@ -1,0 +1,22 @@
+{{ define "main" }}
+<article class="piece">
+  <header class="piece__head">
+    <p class="kicker">{{ with .Params.format }}{{ . }}{{ else }}Piece{{ end }}</p>
+    <h1 class="piece__title">{{ .Title }}</h1>
+    {{ with .Params.dek }}<p class="piece__dek">{{ . }}</p>{{ end }}
+    <p class="byline">
+      {{ with .Params.author }}{{ . }}{{ else }}The editors{{ end }}
+      · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+      · {{ .ReadingTime }} min read
+    </p>
+  </header>
+
+  <div class="prose">
+    {{ .Content }}
+  </div>
+
+  <footer class="piece__foot">
+    <p><strong>Something here is wrong?</strong> Our corrections policy is <a href="/standards/#corrections">in the standards</a>. Corrections are published on the piece, in public, with the date.</p>
+  </footer>
+</article>
+{{ end }}
