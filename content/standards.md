@@ -10,6 +10,9 @@ description: "Sourcing, image credits, disclosure, independence and the correcti
 These are the rules we hold ourselves to. They are public so that readers can hold us to them,
 and so that we cannot quietly change them later.
 
+Our house style — how a sentence is built, what each page is called, what we will not print — is
+in the [style guide](/style-guide/).
+
 ## Sourcing
 
 Every factual claim in a reported piece is traceable to a source we can name: a person we

@@ -19,6 +19,7 @@ buildDrafts = false
   posts = "/posts/:slug/"
   about = "/about/"
   standards = "/standards/"
+  style-guide = "/style-guide/"
 
 [markup.goldmark.renderer]
   unsafe = false
