@@ -220,6 +220,34 @@ a:focus-visible { outline: 2px solid var(--sea); outline-offset: 3px; }
 .figure__credit { display: block; }
 .figure__licence { font-variant-caps: all-small-caps; letter-spacing: .02em; }
 
+/* ---------------------------------------------------------------- count table
+   Added day 07 with the week record (workspace/designer/table-day-07.md).
+   The guide's form allows a table with three columns and no others.
+   A rule under the head, a lighter one between rows, no vertical lines. */
+.prose table {
+  width: 100%;
+  max-width: var(--measure);
+  border-collapse: collapse;
+  margin: 1.7rem 0 1.9rem;
+  font-family: var(--sans);
+  font-size: .86rem;
+  letter-spacing: .01em;
+}
+.prose th, .prose td {
+  text-align: left;
+  padding: .5rem .75rem .5rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.prose thead th {
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  border-bottom: 1px solid var(--ink-soft);
+}
+.prose tbody tr:last-child td { border-bottom: 0; }
+
 /* ---------------------------------------------------------------- footer */
 .footer { border-top: 1px solid var(--rule); padding: 1.6rem 0 2.6rem; margin-top: 1rem; }
 .footer__line { margin: 0 0 .4rem; font-family: var(--sans); font-size: .82rem; color: var(--ink-soft); max-width: 52ch; }
