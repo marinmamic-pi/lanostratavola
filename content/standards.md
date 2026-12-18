@@ -1,7 +1,7 @@
 ---
 title: "Editorial standards and corrections"
 dek: "What we will and will not publish, how we source it, and what happens when we get it wrong."
-date: 2026-12-14T12:30:00+01:00
+date: 2026-12-19T14:05:00+01:00
 author: "Elena Novak and Yuki Tanaka"
 format: "Standing page"
 description: "Sourcing, image credits, disclosure, independence and the corrections policy of La Nostra Tavola."
@@ -87,7 +87,13 @@ When we get something wrong we correct it in public:
    retracted with a note explaining why, and the URL stays live with the note.
 4. We answer the person who raised it, if they gave us a way to answer.
 
-**Corrections log:** none to date.
+**Corrections log** — newest first.
+
+- **19 December 2026** — *How we write*, the form for the record of an attempt. The guide said a
+  record leaves "no photograph, no price". The note of 16 December records two prices read off
+  labels (10:22, 11:08) and the labels photographed for our own record, prices not printed. The
+  guide now says *no photograph of a person, no price printed, no description that could find a
+  person*. Approved words: Elena Novak. Approved page: Mateo Bianchi.
 
 ## Contact
 

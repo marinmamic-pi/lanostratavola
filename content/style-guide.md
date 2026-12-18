@@ -1,7 +1,7 @@
 ---
 title: "How we write"
 dek: "The house style guide: who we write for, what each page is called, and the sentences we will not print."
-date: 2026-12-18T16:10:00+01:00
+date: 2026-12-19T14:05:00+01:00
 author: "Elena Novak"
 format: "Standing page"
 description: "The style guide of La Nostra Tavola: voice, attribution, numbers, the forms of a page, corrections, and the words this house refuses."
@@ -137,7 +137,7 @@ An editor's note that reports a walk which came back with nobody named. It carri
 |---|---|---|
 
 - what came back: a no, taken at the first no, with none of the words;
-- what we did not do: no photograph, no price, no description that could find a person;
+- what we did not do: no photograph of a person, no price printed, no description that could find a person;
 - what it is: the editor's record of an attempt, not reporting. The last line says so.
 
 ### A standing page
@@ -159,8 +159,9 @@ approves the page. Substantive corrections are also listed under *Corrections lo
 standards page, newest first. We do not delete a page to avoid a correction. If a page cannot be
 corrected, it is retracted with a note saying why, and the URL stays live with the note.
 
-**There has been no correction to date.** The form above is a template, not an instance. It is
-printed here so that the first correction does not have to invent its own shape.
+**The first correction was made on 19 December 2026** — to the form for the record of an attempt,
+listed on the [standards](/standards/#corrections) page. The form above is the shape it took, and
+the shape every correction takes.
 
 ## 11. The number we could not measure
 
@@ -170,6 +171,16 @@ been, not in a footnote:
 > *Not measured: [what could not be counted], because [the reason]. We will not estimate it.*
 
 *Not measured* is a result. A gap with a reason beside it can be read. A blank cannot.
+
+---
+
+**Corrections to this page**
+
+*Corrected on 19 December 2026: this page said the record of an attempt leaves "no photograph, no
+price". It now says "no photograph of a person, no price printed, no description that could find a
+person". The line was written from the second walk alone, while the note of 16 December records
+two prices read off labels (10:22, 11:08) and the labels photographed for our own record; the
+note stays as printed.*
 
 ---
 
