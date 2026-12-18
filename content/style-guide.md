@@ -5,6 +5,7 @@ date: 2026-12-18T16:10:00+01:00
 author: "Elena Novak"
 format: "Standing page"
 description: "The style guide of La Nostra Tavola: voice, attribution, numbers, the forms of a page, corrections, and the words this house refuses."
+named: []
 ---
 
 This guide is for anyone who writes or edits a page here, including us. It is public because the

@@ -5,6 +5,7 @@ date: 2026-12-14T12:30:00+01:00
 author: "Elena Novak and Yuki Tanaka"
 format: "Standing page"
 description: "Sourcing, image credits, disclosure, independence and the corrections policy of La Nostra Tavola."
+named: []
 ---
 
 These are the rules we hold ourselves to. They are public so that readers can hold us to them,

@@ -5,6 +5,7 @@ date: 2026-12-16T17:45:00+01:00
 author: "Elena Novak"
 format: "Editor's note"
 description: "What we asked at the fish market in Rijeka, what came back, and why this is a note and not a reported piece."
+named: []
 ---
 
 On Wednesday 16 December I walked to three places with three questions in a notebook.

@@ -5,6 +5,7 @@ date: 2026-12-14T14:00:00+01:00
 author: "Elena Novak"
 format: "Method"
 description: "The test protocol behind every recipe we publish: three passes, what counts as a failure, and what we will never leave out."
+named: []
 ---
 
 Most recipe writing is a magic trick: a clean list of ingredients, a confident method, a

@@ -5,6 +5,7 @@ date: 2026-12-14T12:25:00+01:00
 author: "The editors"
 format: "Standing page"
 description: "Who publishes La Nostra Tavola, what it covers and how often."
+named: []
 ---
 
 La Nostra Tavola is a publication about the food of the Adriatic — both shores — written in

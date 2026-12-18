@@ -5,6 +5,7 @@ date: 2026-12-14T12:20:00+01:00
 author: "Elena Novak"
 format: "Masthead"
 description: "What this publication is for, what it will publish, and the rule every piece has to pass."
+named: []
 ---
 
 *La nostra tavola.* Our table. It is the phrase you use when you mean the food and also the
