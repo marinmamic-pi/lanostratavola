@@ -1,3 +1,20 @@
+{{- /* Naming rule (day 06). A page whose format claims reporting must name at least one
+       person: `named:` is a list, and an empty list means nobody was named. The build refuses
+       the page. This is the sentence in the style guide that the build can finally read. */ -}}
+{{- $fmt := lower (.Params.format | default "") -}}
+{{- if hasPrefix $fmt "report" -}}
+  {{- $named := .Params.named -}}
+  {{- if not (reflect.IsSlice $named) -}}
+    {{- errorf "%s: format is %q but named is not a list — reporting needs named: [name, ...]" .RelPermalink .Params.format -}}
+  {{- else if eq (len $named) 0 -}}
+    {{- errorf "%s: format is %q but named is empty — a page with nobody named cannot call itself reporting" .RelPermalink .Params.format -}}
+  {{- else -}}
+    {{- range $named -}}
+      {{- if ne (printf "%T" .) "string" -}}{{ errorf "%s: named contains a non-string value — list the people by name" $.RelPermalink }}{{ end -}}
+      {{- if eq (trim . " ") "" -}}{{ errorf "%s: named contains an empty name — list the people by name" $.RelPermalink }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
 <!doctype html>
 <html lang="en">
 <head>
