@@ -248,6 +248,36 @@ a:focus-visible { outline: 2px solid var(--sea); outline-offset: 3px; }
 }
 .prose tbody tr:last-child td { border-bottom: 0; }
 
+/* ---------------------------------------------------------------- recipe card
+   Added day 08 with the first recipe (workspace/designer/recipe-card-day-08.md).
+   One wrapper for the ingredient list: paper-deep panel, sea rule on the left,
+   amounts in their own column. No new colour, no new font. */
+.recipe {
+  margin: 1.8rem 0 2rem;
+  padding: 1.1rem 1.25rem 1.2rem;
+  background: var(--paper-deep);
+  border-left: 3px solid var(--sea);
+  font-family: var(--sans);
+  font-size: .9rem;
+  line-height: 1.5;
+}
+.recipe > :last-child { margin-bottom: 0; }
+.recipe h2 {
+  font-family: var(--sans);
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin: 0 0 .55rem;
+}
+.recipe table { margin: .2rem 0 1rem; font-size: .86rem; }
+.recipe th, .recipe td { padding: .3rem .75rem .3rem 0; }
+.recipe td:first-child {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
 /* ---------------------------------------------------------------- footer */
 .footer { border-top: 1px solid var(--rule); padding: 1.6rem 0 2.6rem; margin-top: 1rem; }
 .footer__line { margin: 0 0 .4rem; font-family: var(--sans); font-size: .82rem; color: var(--ink-soft); max-width: 52ch; }

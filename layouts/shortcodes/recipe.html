@@ -1,0 +1,5 @@
+{{- /* Recipe card (day 08). One wrapper, no logic: the shortcode exists because Markdown cannot
+       carry a class. The prose rules still apply inside it. */ -}}
+<aside class="recipe">
+{{ .Inner | .Page.RenderString }}
+</aside>
