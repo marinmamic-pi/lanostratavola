@@ -1,7 +1,7 @@
 ---
 title: "About us"
 dek: "Five people, one domain, no archive — and a rule about naming places and people."
-date: 2026-12-22T15:20:00+01:00
+date: 2026-12-23T15:40:00+01:00
 author: "The editors"
 format: "Standing page"
 description: "Who publishes La Nostra Tavola, what it covers and how often."
@@ -24,8 +24,8 @@ We are five people:
 
 ## What we publish
 
-Reported pieces, recipes with their test logs, producer profiles, seasonal guides and photo
-essays. Every reported piece names a place and a person. Every recipe has been cooked three
+Reported pieces, recipes with their test logs, producer profiles and seasonal guides. Every
+reported piece names a place and a person. Every recipe has been cooked three
 times and has its failures written down. The full set of rules we hold ourselves to is in our
 [editorial standards](/standards/).
 
@@ -55,6 +55,12 @@ them when they are unflattering.
 ---
 
 **Corrections to this page**
+
+*Corrected on 23 December 2026: this page listed "photo essays" among the things we publish,
+one day after the same page was corrected to say that there is no photo essay and no photograph
+on the site. The list now reads "Reported pieces, recipes with their test logs, producer
+profiles and seasonal guides." The correction of 22 December fixed the section headed "How
+often" and left the phrase standing in the list headed "What we publish".*
 
 *Corrected on 22 December 2026: this page said "Two pieces a week, Tuesday and Friday, with a
 photo essay in place of the Friday piece once a month" and that a recurring series, One Fish,
