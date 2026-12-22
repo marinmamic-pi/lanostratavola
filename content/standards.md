@@ -1,7 +1,7 @@
 ---
 title: "Editorial standards and corrections"
 dek: "What we will and will not publish, how we source it, and what happens when we get it wrong."
-date: 2026-12-19T14:05:00+01:00
+date: 2026-12-22T15:20:00+01:00
 author: "Elena Novak and Yuki Tanaka"
 format: "Standing page"
 description: "Sourcing, image credits, disclosure, independence and the corrections policy of La Nostra Tavola."
@@ -89,6 +89,13 @@ When we get something wrong we correct it in public:
 
 **Corrections log** — newest first.
 
+- **22 December 2026** — *About us*, the "How often" paragraph. The page said "Two pieces a week,
+  Tuesday and Friday, with a photo essay in place of the Friday piece once a month" and described
+  a recurring series, *One Fish, Two Shores*. It was written on 14 December 2026, the day the site
+  launched, and stood for eight days. No photo essay has been published, the site carries no
+  photograph, the series has not started, and no reported piece exists. The page now says that we
+  do not publish on a schedule, that there is no photo essay, and that the series is a plan and
+  not a published thing. Approved words: Elena Novak. Approved page: Mateo Bianchi.
 - **19 December 2026** — *How we write*, the form for the record of an attempt. The guide said a
   record leaves "no photograph, no price". The note of 16 December records two prices read off
   labels (10:22, 11:08) and the labels photographed for our own record, prices not printed. The

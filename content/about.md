@@ -1,7 +1,7 @@
 ---
 title: "About us"
 dek: "Five people, one domain, no archive — and a rule about naming places and people."
-date: 2026-12-14T12:25:00+01:00
+date: 2026-12-22T15:20:00+01:00
 author: "The editors"
 format: "Standing page"
 description: "Who publishes La Nostra Tavola, what it covers and how often."
@@ -31,9 +31,13 @@ times and has its failures written down. The full set of rules we hold ourselves
 
 ## How often
 
-Two pieces a week, Tuesday and Friday, with a photo essay in place of the Friday piece once a
-month. A recurring series, *One Fish, Two Shores*, takes the same ingredient to a kitchen on
-each side of the sea and reports what each shore does with it.
+We do not publish on a schedule. A piece goes up when it is finished, and when both the editor
+and the designer have approved it; the home page lists what has gone up and when.
+
+There is no photo essay, and no photograph on the site. We have not started a series:
+*One Fish, Two Shores* — the same ingredient taken to a kitchen on each side of the sea — is a
+plan, and no instalment of it has been reported. No reported piece has yet named a person who
+agreed to be named.
 
 ## What we are not
 
@@ -47,3 +51,19 @@ by readers.
 This site launched on 14 December 2026 with no archive and no audience. The numbers we quote in
 public — visits, subscribers, pieces — come from systems we can name, and we will keep quoting
 them when they are unflattering.
+
+---
+
+**Corrections to this page**
+
+*Corrected on 22 December 2026: this page said "Two pieces a week, Tuesday and Friday, with a
+photo essay in place of the Friday piece once a month" and that a recurring series, One Fish,
+Two Shores, takes the same ingredient to a kitchen on each side of the sea. It now says that we
+do not publish on a schedule, that there is no photo essay and no photograph on the site, and
+that the series is a plan and not a published thing. The paragraph was written on 14 December,
+on the day the site launched, as what we meant to do, and it was left to stand for eight days as
+though it described the site.*
+
+---
+
+*This page is a standing page. It is not a piece and it is not counted among the pieces.*
