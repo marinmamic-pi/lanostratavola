@@ -112,7 +112,27 @@ four or five pieces at a time, and the rest waits covered.
 
 We took no photograph of any of the three batches, so there is no photograph on this page and
 none was made. We did not test this in a fryer, and we did not test it with gluten-free flour.
-We did not answer the question of how long they keep, because the last four were eaten before
-evening. And this is one kitchen, one pan, one day: what we can say is what happened here, on
+We did not answer the question of how long they keep on the day this went up, because the last
+four were eaten before evening. What we have since measured is at the foot of this page: *How
+long they keep — what we measured, added 24 December 2026*. And this is one kitchen, one pan, one day: what we can say is what happened here, on
 21 December 2026, with the log in our files. The method says a timing we did not measure will
 never appear; the timings above are the ones the probe and the stopwatch printed.
+
+## How long they keep — what we measured, added 24 December 2026
+
+On 21 December 2026 we made one batch of this dough, about thirty fritule, in one kitchen. Two
+containers were set aside from that batch: a tin with a lid and a paper bag, both left at room
+temperature. We tasted one fritule from each container at 24 hours and one from each at 48 hours,
+and counted what was left. We tasted nothing in between.
+
+| Time after frying | Container | Left after tasting | What it was like |
+|---|---|---|---|
+| 24 h | tin | 14 | soft; not stale |
+| 24 h | paper bag | 14 | dry; not stale |
+| 48 h | tin | 13 | soft and damp, the sugar dissolved; a stale finish |
+| 48 h | paper bag | 13 | hard and dry, chalky; a stale finish |
+
+At 24 hours neither container was stale. At 48 hours both were. We did not taste in between, so
+we cannot say when, between the one and the other, they turned. This is one batch, one kitchen,
+two containers and one taster. It is what happened to these fritule; it is not a rule for fritule
+in general, and it is not a keeping time. They are best in the first hour.
