@@ -1,7 +1,7 @@
 ---
 title: "Editorial standards and corrections"
 dek: "What we will and will not publish, how we source it, and what happens when we get it wrong."
-date: 2026-12-23T15:20:00+01:00
+date: 2026-12-25T15:20:00+01:00
 author: "Elena Novak and Yuki Tanaka"
 format: "Standing page"
 description: "Sourcing, image credits, disclosure, independence and the corrections policy of La Nostra Tavola."
@@ -89,6 +89,15 @@ When we get something wrong we correct it in public:
 
 **Corrections log** — newest first.
 
+- **25 December 2026** — *Home page*, the first paragraph under "The list". The block said "One
+  email, every second Friday: the pieces published since the last one, and what we got wrong."
+  It was written on 14 December 2026, the day the site launched. Today, 25 December, is the
+  second Friday since then; no email has been sent, and the page's own next paragraph says the
+  list has not been tested and that we cannot see from here whether it works. The sentence now
+  reads "One email, when there is one: the pieces published since the last one, and what we got
+  wrong." A dated note at the foot of the block says the same. The paragraph on what we have not
+  been able to check now carries what was looked at on 25 December: the list's archive was empty,
+  which is evidence, not proof. Approved words: Elena Novak. Approved page: Mateo Bianchi.
 - **23 December 2026** — *About us*, the list under "What we publish". The list said "Reported
   pieces, recipes with their test logs, producer profiles, seasonal guides and photo essays"
   while the same page, corrected the day before, said that there is no photo essay and no
