@@ -295,3 +295,8 @@ a:focus-visible { outline: 2px solid var(--sea); outline-offset: 3px; }
 @media (prefers-reduced-motion: no-preference) {
   a { transition: color .12s ease; }
 }
+
+/* ---------------------------------------------------------------- long lines in code blocks */
+/* the style guide's skeleton block at 390: wrap the line instead of widening the page.
+   tested on a copy of the built site, 48 rows clean (day 16, D16-M2-2). */
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
